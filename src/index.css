@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-espresso-950: #120d0a;
+  --color-espresso-900: #1a130f;
+  --color-espresso-850: #211813;
+  --color-espresso-800: #2b1f18;
+
+  --color-beige-100: #f5efe6;
+  --color-beige-200: #e7d5b8;
+  --color-beige-300: #c8beb0;
+  --color-beige-400: #a49786;
+
+  --color-gold-400: #e2c182;
+  --color-gold-500: #cfa65e;
+  --color-gold-600: #b28942;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #120d0a;
+    color: #f5efe6;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #cfa65e;
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle architectural fluted wood pinstripe backdrop */
+.fluted-wood-pattern {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(207, 166, 94, 0.045) 0px,
+    rgba(207, 166, 94, 0.045) 1px,
+    transparent 1px,
+    transparent 28px
+  );
+}
+

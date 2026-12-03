@@ -1,0 +1,6 @@
+{
+  "name": "SLLOK – Plywood",
+  "description": "SLLOK – Engineered for Excellence. Premium Plywood & Face Veneer collections including SLLOK Gold, SLLOK Club, and SLLOK Platinum for modern living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
